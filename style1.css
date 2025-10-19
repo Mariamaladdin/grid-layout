@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 60%;
+    height: 100vh;
+    display: grid;
+    grid-template-areas: 
+    
+   
+    "box1 box3 box5"
+    "box1 box3 box5"
+    "box2 box3 box6"
+    "box2 box3 box6"
+    "box2 box3 box7"
+    "box2 box4 box7"
+    "box2 box4 box7"
+    ". box4 box7"
+    ". box4 ."
+    ;
+    gap: 20px;
+    margin: 50px auto;
+}
+.box1{
+    background-color: orange;
+    grid-area: box1;
+}
+.box2{
+    background-color: rgb(143, 171, 216);
+    grid-area: box2;
+}.box3{
+    background-color: rgb(249, 178, 179);
+    grid-area: box3;
+}.box4{
+    background-color: rgb(81, 190, 128);
+    grid-area: box4;
+}.box5{
+    background-color: rgb(153, 188, 134);
+    grid-area: box5;
+}.box6{
+    background-color: rgb(229, 150, 209);
+    grid-area: box6;
+}.box7{
+    background-color: rgb(58, 82, 115);
+    grid-area: box7;
+}
+.box{
+    box-shadow:10px 10px 30px rgba(0, 0, 0,0.3);
+}
